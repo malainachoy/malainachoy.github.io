@@ -6,6 +6,8 @@
 
   <title>Academic Projects | Malaina Choy</title>
 
+  <meta name="description" content="Mechanical and biomedical engineering projects spanning machine design, CAD, materials selection, mechanism analysis, medical device development, and biomechanics.">
+
   <style>
     * {
       box-sizing: border-box;
@@ -124,6 +126,28 @@
       color: #555;
     }
 
+    .project-navigation {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 40px;
+    }
+
+    .project-navigation a {
+      border: 1px solid #ccc;
+      border-radius: 100px;
+      padding: 12px 22px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .project-navigation a:hover {
+      background: #181818;
+      color: #ffffff;
+      border-color: #181818;
+    }
+
     /* FEATURED INTRO */
 
     .featured-heading {
@@ -131,7 +155,13 @@
     }
 
     .featured-heading h2 {
-      margin-bottom: 0;
+      margin-bottom: 25px;
+    }
+
+    .featured-heading > p:last-child {
+      max-width: 800px;
+      color: #555;
+      font-size: 1.1rem;
     }
 
     /* FEATURED PROJECT */
@@ -140,6 +170,10 @@
       border-top: 1px solid #ddd;
       padding-top: 100px;
       padding-bottom: 120px;
+    }
+
+    .featured-project:last-child {
+      padding-bottom: 0;
     }
 
     .project-header {
@@ -284,6 +318,11 @@
       font-size: 1.1rem;
     }
 
+    .mechanical-intro .label {
+      font-size: 0.78rem;
+      color: #777;
+    }
+
     .mechanical-project {
       padding: 55px 0;
       border-top: 1px solid #ccc;
@@ -371,14 +410,30 @@
     }
 
     .skills-section h2 {
-      max-width: 800px;
+      max-width: 850px;
+    }
+
+    .skill-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 45px 70px;
+      margin-top: 60px;
+    }
+
+    .skill-group {
+      border-top: 1px solid #555;
+      padding-top: 25px;
+    }
+
+    .skill-group h3 {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
     }
 
     .skill-list {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
-      margin-top: 45px;
     }
 
     .skill {
@@ -414,7 +469,8 @@
 
       .project-header,
       .bed-exit-layout,
-      .mechanical-grid {
+      .mechanical-grid,
+      .skill-grid {
         grid-template-columns: 1fr;
         gap: 30px;
       }
@@ -449,6 +505,33 @@
         gap: 15px;
       }
     }
+
+    @media (max-width: 500px) {
+
+      .container {
+        padding-left: 22px;
+        padding-right: 22px;
+      }
+
+      nav {
+        padding-left: 22px;
+        padding-right: 22px;
+      }
+
+      .hero {
+        padding-top: 85px;
+        padding-bottom: 85px;
+      }
+
+      .hero h1 {
+        font-size: 3.5rem;
+      }
+
+      .bed-exit-image {
+        padding: 20px;
+      }
+    }
+
   </style>
 </head>
 
@@ -485,248 +568,53 @@
   </h1>
 
   <p class="hero-description">
-    Selected coursework demonstrating my experience in biomechanics,
-    medical device design, mechanical systems, materials selection,
-    CAD, and engineering analysis.
+    A selection of engineering design and analysis projects
+    spanning mechanical systems, product development,
+    materials selection, medical devices, and biomechanics.
+    These projects demonstrate my approach to combining
+    analytical problem-solving with practical engineering design.
   </p>
+
+  <div class="project-navigation">
+
+    <a href="#mechanical">
+      Mechanical Engineering ↓
+    </a>
+
+    <a href="#biomedical">
+      Biomedical Engineering ↓
+    </a>
+
+    <a href="#skills">
+      Technical Skills ↓
+    </a>
+
+  </div>
 
 </header>
 
 
-<!-- FEATURED PROJECTS -->
-
-<section class="container">
-
-  <div class="featured-heading">
-
-    <p class="label">
-      Selected Projects
-    </p>
-
-    <h2>
-      Biomedical & Biomechanics
-    </h2>
-
-  </div>
-
-
-  <!-- GAIT -->
-
-  <article class="featured-project">
-
-    <div class="project-header">
-
-      <p class="project-number">
-        01 / BIOMECHANICS
-      </p>
-
-      <div class="project-title">
-
-        <h2>
-          Gait & Asymmetric Loading Analysis
-        </h2>
-
-        <p class="body-copy">
-          Investigated how different methods of carrying an external
-          load influence gait mechanics and postural asymmetry during
-          walking by comparing unloaded, backpack, and unilateral
-          side-bag conditions.
-        </p>
-
-        <div class="tags">
-
-          <span class="tag">Biomechanics</span>
-          <span class="tag">Gait Analysis</span>
-          <span class="tag">Human Movement</span>
-          <span class="tag">Data Analysis</span>
-
-        </div>
-
-      </div>
-
-    </div>
-
-
-    <div class="gait-visual">
-
-      <p class="gait-question">
-        How does load placement influence asymmetry and
-        compensatory movement during walking?
-      </p>
-
-
-      <div class="conditions">
-
-        <div class="condition">
-          <span>CONDITION 01</span>
-          <strong>Unloaded</strong>
-        </div>
-
-        <div class="condition">
-          <span>CONDITION 02</span>
-          <strong>Backpack</strong>
-        </div>
-
-        <div class="condition">
-          <span>CONDITION 03</span>
-          <strong>Side Bag</strong>
-        </div>
-
-      </div>
-
-
-      <p class="measure-label">
-        Measures Investigated
-      </p>
-
-
-      <div class="measures">
-
-        <div class="measure">
-          Shoulder Asymmetry
-        </div>
-
-        <div class="measure">
-          Pelvic Asymmetry
-        </div>
-
-        <div class="measure">
-          Lateral Trunk Lean
-        </div>
-
-        <div class="measure">
-          Gait Loading
-        </div>
-
-      </div>
-
-    </div>
-
-  </article>
-
-
-  <!-- BED EXIT -->
-
-  <article class="featured-project">
-
-    <div class="project-header">
-
-      <p class="project-number">
-        02 / MEDICAL DEVICE DESIGN
-      </p>
-
-      <div class="project-title">
-
-        <h2>
-          Passive Bed-Exit Indicator
-        </h2>
-
-        <p class="body-copy">
-          Developed a passive mechanical bed-exit indicator for a
-          healthcare setting in Northern Uganda. The project emphasized
-          designing around the needs of the intended users and
-          environment while minimizing reliance on complex electronics
-          and infrastructure.
-        </p>
-
-        <div class="tags">
-
-          <span class="tag">Medical Device Design</span>
-          <span class="tag">Human-Centred Design</span>
-          <span class="tag">Mechanical Design</span>
-          <span class="tag">Design Requirements</span>
-
-        </div>
-
-      </div>
-
-    </div>
-
-
-    <div class="bed-exit-layout">
-
-      <div class="bed-exit-image">
-
-        <img
-          src="images/bed-exit.png"
-          alt="Passive bed-exit indicator showing patient-down and patient-up configurations"
-        >
-
-      </div>
-
-
-      <div class="design-points">
-
-        <div class="design-point">
-
-          <strong>
-            Passive Operation
-          </strong>
-
-          <p>
-            Mechanical operation reduces dependence on electronic
-            sensing and complex supporting infrastructure.
-          </p>
-
-        </div>
-
-
-        <div class="design-point">
-
-          <strong>
-            User-Focused Design
-          </strong>
-
-          <p>
-            Concept development considered the intended healthcare
-            setting, users, and practical operating constraints.
-          </p>
-
-        </div>
-
-
-        <div class="design-point">
-
-          <strong>
-            Position Indication
-          </strong>
-
-          <p>
-            The mechanism provides a visible change between
-            patient-down and patient-up states.
-          </p>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </article>
-
-</section>
-
-
 <!-- MECHANICAL ENGINEERING -->
 
-<section class="section mechanical-section">
+<section id="mechanical" class="section mechanical-section">
 
   <div class="container">
 
     <div class="mechanical-intro">
 
       <p class="label">
-        Additional Coursework
+        Selected Projects / 01
       </p>
 
       <h2>
-        Mechanical Engineering Work
+        Mechanical Engineering
       </h2>
 
       <p>
-        Additional projects developed my experience in machine design,
-        materials selection, CAD, mechanism analysis, and engineering
-        decision-making.
+        Projects focused on mechanical system design,
+        component selection, materials engineering,
+        computational modelling, and analytical
+        problem-solving.
       </p>
 
     </div>
@@ -741,7 +629,7 @@
         <div>
 
           <p class="label">
-            Machine Design
+            01 / Machine Design
           </p>
 
           <h3>
@@ -754,11 +642,13 @@
         <div>
 
           <p class="mechanical-description">
-            Designed a gearbox system for a ski-lift application using
-            mechanical design calculations, component selection, and
-            CAD. The project required translating operating requirements
-            into component-level design decisions and documenting the
-            resulting mechanical system.
+            Designed a mechanical gearbox for a ski-lift
+            application, translating operating requirements
+            into component-level design decisions through
+            engineering calculations, component selection,
+            and CAD modelling. The project emphasized
+            systematic mechanical design and technical
+            documentation.
           </p>
 
 
@@ -771,7 +661,7 @@
               </span>
 
               <strong>
-                Requirements
+                Design Requirements
               </strong>
 
             </div>
@@ -822,8 +712,82 @@
 
             <span class="tag">SolidWorks</span>
             <span class="tag">Machine Design</span>
+            <span class="tag">Mechanical Systems</span>
             <span class="tag">Component Selection</span>
-            <span class="tag">Mechanical Analysis</span>
+            <span class="tag">Engineering Calculations</span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </article>
+
+
+    <!-- SHEAR -->
+
+    <article class="mechanical-project">
+
+      <div class="mechanical-grid">
+
+        <div>
+
+          <p class="label">
+            02 / Mechanism Design
+          </p>
+
+          <h3>
+            Mechanical Shear Mechanism
+          </h3>
+
+        </div>
+
+
+        <div>
+
+          <p class="mechanical-description">
+            Developed and analyzed a mechanical shear
+            mechanism using CAD, analytical calculations,
+            graphical methods, and motion analysis.
+            The project investigated the relationship
+            between mechanism geometry and movement,
+            combining mechanical modelling with
+            engineering analysis and technical drawings.
+          </p>
+
+
+          <div class="shear-images">
+
+            <div class="shear-image">
+
+              <img
+                src="images/shear-drawings.png"
+                alt="Dimensioned engineering drawing of shear mechanism"
+              >
+
+            </div>
+
+
+            <div class="shear-image">
+
+              <img
+                src="images/shear-mechanism.png"
+                alt="CAD model of mechanical shear mechanism"
+              >
+
+            </div>
+
+          </div>
+
+
+          <div class="tags">
+
+            <span class="tag">CAD</span>
+            <span class="tag">Mechanism Design</span>
+            <span class="tag">Kinematics</span>
+            <span class="tag">Motion Analysis</span>
+            <span class="tag">Engineering Drawings</span>
 
           </div>
 
@@ -843,7 +807,7 @@
         <div>
 
           <p class="label">
-            Materials
+            03 / Materials & Manufacturing
           </p>
 
           <h3>
@@ -856,9 +820,12 @@
         <div>
 
           <p class="mechanical-description">
-            Evaluated material and coating options for Maglin Site
-            Furniture using engineering requirements, material-selection
-            tools, and manufacturing considerations to develop a
+            Evaluated material and coating alternatives
+            for Maglin Site Furniture using engineering
+            requirements, material-selection tools,
+            and manufacturing considerations. The project
+            involved screening alternatives, evaluating
+            engineering trade-offs, and developing a
             justified material and process recommendation.
           </p>
 
@@ -925,74 +892,7 @@
             <span class="tag">Materials Selection</span>
             <span class="tag">Coatings</span>
             <span class="tag">Manufacturing</span>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </article>
-
-
-    <!-- SHEAR -->
-
-    <article class="mechanical-project">
-
-      <div class="mechanical-grid">
-
-        <div>
-
-          <p class="label">
-            Mechanism Design
-          </p>
-
-          <h3>
-            Shear Mechanism
-          </h3>
-
-        </div>
-
-
-        <div>
-
-          <p class="mechanical-description">
-            Developed and analyzed a mechanical shear mechanism using
-            CAD, analytical calculations, graphical methods, and motion
-            analysis to investigate mechanism geometry and movement.
-          </p>
-
-
-          <div class="shear-images">
-
-            <div class="shear-image">
-
-              <img
-                src="images/shear-drawings.png"
-                alt="Dimensioned engineering drawing of shear mechanism"
-              >
-
-            </div>
-
-
-            <div class="shear-image">
-
-              <img
-                src="images/shear-mechanism.png"
-                alt="CAD model of mechanical shear mechanism"
-              >
-
-            </div>
-
-          </div>
-
-
-          <div class="tags">
-
-            <span class="tag">CAD</span>
-            <span class="tag">Mechanism Design</span>
-            <span class="tag">Motion Analysis</span>
-            <span class="tag">Engineering Drawings</span>
+            <span class="tag">Engineering Decision-Making</span>
 
           </div>
 
@@ -1007,35 +907,329 @@
 </section>
 
 
+<!-- BIOMEDICAL ENGINEERING -->
+
+<section id="biomedical" class="section container">
+
+  <div class="featured-heading">
+
+    <p class="label">
+      Selected Projects / 02
+    </p>
+
+    <h2>
+      Biomedical Engineering
+    </h2>
+
+    <p>
+      Projects applying engineering principles to healthcare,
+      medical device development, human movement,
+      and biomechanical analysis, with an emphasis
+      on practical design and user needs.
+    </p>
+
+  </div>
+
+
+  <!-- BED EXIT -->
+
+  <article class="featured-project">
+
+    <div class="project-header">
+
+      <p class="project-number">
+        04 / MEDICAL DEVICE DESIGN
+      </p>
+
+      <div class="project-title">
+
+        <h2>
+          Passive Bed-Exit Indicator
+        </h2>
+
+        <p class="body-copy">
+          Developed a passive mechanical bed-exit indicator
+          for a healthcare setting in Northern Uganda.
+          The project combined mechanical design,
+          medical device development, and human-centred
+          design to address practical operating constraints
+          while minimizing reliance on complex electronics
+          and supporting infrastructure.
+        </p>
+
+        <div class="tags">
+
+          <span class="tag">Medical Device Design</span>
+          <span class="tag">Mechanical Design</span>
+          <span class="tag">Human-Centred Design</span>
+          <span class="tag">Concept Development</span>
+          <span class="tag">Design Requirements</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <div class="bed-exit-layout">
+
+      <div class="bed-exit-image">
+
+        <img
+          src="images/bed-exit.png"
+          alt="Passive bed-exit indicator showing patient-down and patient-up configurations"
+        >
+
+      </div>
+
+
+      <div class="design-points">
+
+        <div class="design-point">
+
+          <strong>
+            Mechanical Operation
+          </strong>
+
+          <p>
+            A passive mechanical approach reduces
+            dependence on electronic sensing and
+            complex supporting infrastructure.
+          </p>
+
+        </div>
+
+
+        <div class="design-point">
+
+          <strong>
+            User-Focused Design
+          </strong>
+
+          <p>
+            Concept development considered the intended
+            healthcare environment, user needs, and
+            practical operating constraints.
+          </p>
+
+        </div>
+
+
+        <div class="design-point">
+
+          <strong>
+            Functional Design
+          </strong>
+
+          <p>
+            The mechanism provides a visible change
+            between patient-down and patient-up states.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </article>
+
+
+  <!-- GAIT -->
+
+  <article class="featured-project">
+
+    <div class="project-header">
+
+      <p class="project-number">
+        05 / BIOMECHANICAL ANALYSIS
+      </p>
+
+      <div class="project-title">
+
+        <h2>
+          Gait & Asymmetric Loading Analysis
+        </h2>
+
+        <p class="body-copy">
+          Investigated the relationship between external
+          load distribution and human movement by comparing
+          unloaded, backpack, and unilateral side-bag
+          walking conditions. The project applied
+          biomechanical principles and quantitative
+          analysis to examine gait mechanics, loading,
+          and postural asymmetry.
+        </p>
+
+        <div class="tags">
+
+          <span class="tag">Biomechanics</span>
+          <span class="tag">Gait Analysis</span>
+          <span class="tag">Human Movement</span>
+          <span class="tag">Mechanical Loading</span>
+          <span class="tag">Data Analysis</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <div class="gait-visual">
+
+      <p class="gait-question">
+        How does external load distribution influence
+        gait mechanics and compensatory movement?
+      </p>
+
+
+      <div class="conditions">
+
+        <div class="condition">
+          <span>CONDITION 01</span>
+          <strong>Unloaded</strong>
+        </div>
+
+        <div class="condition">
+          <span>CONDITION 02</span>
+          <strong>Backpack</strong>
+        </div>
+
+        <div class="condition">
+          <span>CONDITION 03</span>
+          <strong>Side Bag</strong>
+        </div>
+
+      </div>
+
+
+      <p class="measure-label">
+        Measures Investigated
+      </p>
+
+
+      <div class="measures">
+
+        <div class="measure">
+          Shoulder Asymmetry
+        </div>
+
+        <div class="measure">
+          Pelvic Asymmetry
+        </div>
+
+        <div class="measure">
+          Lateral Trunk Lean
+        </div>
+
+        <div class="measure">
+          Gait Loading
+        </div>
+
+      </div>
+
+    </div>
+
+  </article>
+
+</section>
+
+
 <!-- SKILLS SUMMARY -->
 
-<section class="section skills-section">
+<section id="skills" class="section skills-section">
 
   <div class="container">
 
     <p class="label">
-      Across These Projects
+      Technical Expertise
     </p>
 
     <h2>
-      Engineering skills developed through design and analysis.
+      Engineering capabilities across both disciplines.
     </h2>
 
 
-    <div class="skill-list">
+    <div class="skill-grid">
 
-      <span class="skill">Biomechanics</span>
-      <span class="skill">Gait Analysis</span>
-      <span class="skill">Medical Device Design</span>
-      <span class="skill">Human-Centred Design</span>
-      <span class="skill">Mechanical Design</span>
-      <span class="skill">SolidWorks</span>
-      <span class="skill">Machine Design</span>
-      <span class="skill">Materials Selection</span>
-      <span class="skill">Granta</span>
-      <span class="skill">Engineering Analysis</span>
-      <span class="skill">Motion Analysis</span>
-      <span class="skill">Technical Documentation</span>
+      <div class="skill-group">
+
+        <h3>
+          Mechanical Design & Modelling
+        </h3>
+
+        <div class="skill-list">
+
+          <span class="skill">Mechanical Design</span>
+          <span class="skill">SolidWorks</span>
+          <span class="skill">3D CAD Modelling</span>
+          <span class="skill">Machine Design</span>
+          <span class="skill">Mechanism Design</span>
+          <span class="skill">Engineering Drawings</span>
+
+        </div>
+
+      </div>
+
+
+      <div class="skill-group">
+
+        <h3>
+          Biomedical Engineering
+        </h3>
+
+        <div class="skill-list">
+
+          <span class="skill">Medical Device Design</span>
+          <span class="skill">Biomechanics</span>
+          <span class="skill">Gait Analysis</span>
+          <span class="skill">Human-Centred Design</span>
+          <span class="skill">Human Movement</span>
+
+        </div>
+
+      </div>
+
+
+      <div class="skill-group">
+
+        <h3>
+          Materials & Manufacturing
+        </h3>
+
+        <div class="skill-list">
+
+          <span class="skill">Materials Selection</span>
+          <span class="skill">Granta</span>
+          <span class="skill">Manufacturing Processes</span>
+          <span class="skill">Coatings</span>
+          <span class="skill">Component Selection</span>
+
+        </div>
+
+      </div>
+
+
+      <div class="skill-group">
+
+        <h3>
+          Engineering Analysis & Development
+        </h3>
+
+        <div class="skill-list">
+
+          <span class="skill">Engineering Analysis</span>
+          <span class="skill">Kinematics</span>
+          <span class="skill">Motion Analysis</span>
+          <span class="skill">Data Analysis</span>
+          <span class="skill">Design Requirements</span>
+          <span class="skill">Technical Documentation</span>
+
+        </div>
+
+      </div>
 
     </div>
 
